@@ -1,0 +1,19 @@
+# Ignore build artifacts and temporary files
+/build/
+/temp/
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Ignore OS and Editor specific files
+.DS_Store # macOS specific file
+Thumbs.db # Windows specific file
+.idea/ # IntelliJ/WebStorm specific directory
+.vscode/ # VS Code specific directory (optional, depends on project setup)
+*.user # Visual Studio specific file
+*~ # Temporary files created by some editors
+
+# Protheus
+*.pdsbak
+*.workspace
